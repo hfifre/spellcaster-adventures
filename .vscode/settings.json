@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "Spellcaster-Adventures.slnx"
+    "dotnet.defaultSolution": "Spellcaster-adventures.slnx"
 }
